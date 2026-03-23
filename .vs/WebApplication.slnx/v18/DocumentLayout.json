@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\shared\\partialsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\shared\\partialsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\home\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\home\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\viewmodels\\homeproductdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\viewmodels\\homeproductdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\viewcomponents\\loaispmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\viewcomponents\\loaispmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\webapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\webapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\shared\\components\\loaispmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\shared\\components\\loaispmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\home\\sanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\home\\sanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\home\\chitietsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\home\\chitietsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApp1.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\shared\\_layoutindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApp1.csproj|solutionrelative:webapplication\\views\\shared\\_layoutindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\views\\shared\\_layoutogani.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\views\\shared\\_layoutogani.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApp1.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\models\\tchatlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApp1.csproj|solutionrelative:webapplication\\models\\tchatlieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\models\\qlbanvalicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\models\\qlbanvalicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\repository\\iloaisprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\repository\\iloaisprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\repository\\loaisprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\repository\\loaisprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|c:\\users\\ngo van tuan\\source\\repos\\webapplication\\webapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A06509-E5A5-BA4C-296C-97C378396042}|WebApplication\\WebApplication.csproj|solutionrelative:webapplication\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\ProductDetail.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Home\\ProductDetail.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\ProductDetail.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Home\\ProductDetail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T17:16:17.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeProductDetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\ViewModels\\HomeProductDetailViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication\\ViewModels\\HomeProductDetailViewModel.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\ViewModels\\HomeProductDetailViewModel.cs",
+              "RelativeToolTip": "WebApplication\\ViewModels\\HomeProductDetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:07:36.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T04:24:15.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoaiSpMenuViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\ViewComponents\\LoaiSpMenuViewComponent.cs",
+              "RelativeDocumentMoniker": "WebApplication\\ViewComponents\\LoaiSpMenuViewComponent.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\ViewComponents\\LoaiSpMenuViewComponent.cs",
+              "RelativeToolTip": "WebApplication\\ViewComponents\\LoaiSpMenuViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:18:13.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PartialSanPham.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\PartialSanPham.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Shared\\PartialSanPham.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\PartialSanPham.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Shared\\PartialSanPham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T16:49:31.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebApplication.csproj",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\WebApplication.csproj",
+              "RelativeDocumentMoniker": "WebApplication\\WebApplication.csproj",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\WebApplication.csproj",
+              "RelativeToolTip": "WebApplication\\WebApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T03:01:40.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SanPhamTheoLoai.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T16:39:09.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChiTietSanPham.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\ChiTietSanPham.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Home\\ChiTietSanPham.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\ChiTietSanPham.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Home\\ChiTietSanPham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T16:46:53.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\Components\\LoaiSpMenu\\Default.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Shared\\Components\\LoaiSpMenu\\Default.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\Components\\LoaiSpMenu\\Default.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Shared\\Components\\LoaiSpMenu\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:05:00.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T04:09:17.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T04:09:02.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LayoutIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\_LayoutIndex.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Shared\\_LayoutIndex.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\_LayoutIndex.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Shared\\_LayoutIndex.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T16:55:10.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QlbanVaLiContext.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Models\\QlbanVaLiContext.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Models\\QlbanVaLiContext.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Models\\QlbanVaLiContext.cs",
+              "RelativeToolTip": "WebApplication\\Models\\QlbanVaLiContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:42:01.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_LayoutOgani.cshtml",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\_LayoutOgani.cshtml",
+              "RelativeDocumentMoniker": "WebApplication\\Views\\Shared\\_LayoutOgani.cshtml",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Views\\Shared\\_LayoutOgani.cshtml",
+              "RelativeToolTip": "WebApplication\\Views\\Shared\\_LayoutOgani.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T03:54:31.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TChatLieu.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Models\\TChatLieu.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Models\\TChatLieu.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Models\\TChatLieu.cs",
+              "RelativeToolTip": "WebApplication\\Models\\TChatLieu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:52:40.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ILoaiSpRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Repository\\ILoaiSpRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Repository\\ILoaiSpRepository.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Repository\\ILoaiSpRepository.cs",
+              "RelativeToolTip": "WebApplication\\Repository\\ILoaiSpRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:42:07.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Program.cs",
+              "RelativeToolTip": "WebApplication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:41:05.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoaiSpRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Repository\\LoaiSpRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Repository\\LoaiSpRepository.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Repository\\LoaiSpRepository.cs",
+              "RelativeToolTip": "WebApplication\\Repository\\LoaiSpRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:13:17.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\NGO VAN TUAN\\source\\repos\\WebApplication\\WebApplication\\Models\\User.cs",
+              "RelativeToolTip": "WebApplication\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T03:25:11.028Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
